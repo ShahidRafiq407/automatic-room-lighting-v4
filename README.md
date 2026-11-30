@@ -18,6 +18,15 @@ flowchart TD
 - The light sensor provides a daylight override.
 - The toggle logic applies a cooldown and filters short ultrasonic triggers without a PIR sensor.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino Uno | Controller | Arduino Uno named in firmware comments |
+| HC-SR04 | Doorway distance sensor | Ultrasonic trigger and echo |
+| LDR module | Daylight override | Digital output is read by the sketch |
+| Relay module | Light output control | Active-LOW firmware assignment |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -41,3 +50,7 @@ flowchart TD
 ## Source files
 
 - [source/firmware/code.cpp](source/firmware/code.cpp)
+
+## Release notes
+
+- The public file retains the original v4.1 sensing and relay state machine. The numbered I/O table documents firmware assignments, not mains wiring.
