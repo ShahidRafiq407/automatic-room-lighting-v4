@@ -2,7 +2,7 @@
 
 An Arduino room-light controller that uses an ultrasonic doorway sensor and a light sensor. This revision confirms consecutive readings before toggling the relay.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Automatic Room Lighting v4.1 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automatic-room-lighting-v4-1/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Automatic Room Lighting v4.1 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automatic-room-light/).
 
 **Stage** · Firmware prototype
 
