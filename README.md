@@ -2,6 +2,8 @@
 
 An Arduino room-light controller that uses an ultrasonic doorway sensor and a light sensor. This revision confirms consecutive readings before toggling the relay.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Automatic Room Lighting v4.1 guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automatic-room-lighting-v4-1/).
+
 **Stage** · Firmware prototype
 
 ## System overview
@@ -54,3 +56,7 @@ flowchart TD
 ## Release notes
 
 - The public file retains the original v4.1 sensing and relay state machine. The numbered I/O table documents firmware assignments, not mains wiring.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
